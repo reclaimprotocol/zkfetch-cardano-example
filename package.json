@@ -27,7 +27,7 @@
     "clean": "rm -f addressDetails.json proof.json"
   },
   "dependencies": {
-    "@reclaimprotocol/zk-fetch": "^0.3.1",
+    "@reclaimprotocol/zk-fetch": "^2.1.0",
     "ethereum-cryptography": "^3.2.0"
   },
   "devDependencies": {
